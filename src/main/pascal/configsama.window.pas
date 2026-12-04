@@ -154,7 +154,7 @@ type
     FTxtWallpaperPath: TFtEntry;
     FBtnChooseWallpaper: TFtButton;
     FImgWallpaperThumb: TFtImage;
-    FLblWallpaperName: TFtText;
+    FLblWallpaperName: TFtLabel;
     FCardWallpaperPresets: TFtContainer;
     FWallpaperPresetButtons: TFtButtonArray;
 
@@ -260,101 +260,101 @@ type
     procedure ResetPageScroll(APage: TFtWidget);
 
     // WLAN Event Handlers
-    procedure HandleWlanToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleWlanRescan(Sender: TFtButton);
-    procedure HandleConnectedDetails(Sender: TFtButton);
-    procedure HandleConnectedDisconnect(Sender: TFtButton);
-    procedure HandleRowConnectClick(Sender: TFtButton);
+    procedure HandleWlanToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleWlanRescan(Sender: TObject);
+    procedure HandleConnectedDetails(Sender: TObject);
+    procedure HandleConnectedDisconnect(Sender: TObject);
+    procedure HandleRowConnectClick(Sender: TObject);
     procedure RefreshWlanUI(AFreshScan: Boolean = False);
     procedure PromptPasswordAndConnect(const ASsid: string);
     procedure ShowNetworkDetailsDialog(const ASsid: string);
-    procedure HandlePasswordPromptConnect(Sender: TFtButton);
-    procedure HandlePasswordPromptCancel(Sender: TFtButton);
+    procedure HandlePasswordPromptConnect(Sender: TObject);
+    procedure HandlePasswordPromptCancel(Sender: TObject);
 
     // Wired Event Handlers
-    procedure HandleWiredToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleWiredRefresh(Sender: TFtButton);
-    procedure HandleWiredConnectClick(Sender: TFtButton);
+    procedure HandleWiredToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleWiredRefresh(Sender: TObject);
+    procedure HandleWiredConnectClick(Sender: TObject);
     procedure RefreshWiredUI();
 
     // Bluetooth Event Handlers
-    procedure HandleBluetoothToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleBluetoothScanClick(Sender: TFtButton);
-    procedure HandleBluetoothConnectClick(Sender: TFtButton);
+    procedure HandleBluetoothToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleBluetoothScanClick(Sender: TObject);
+    procedure HandleBluetoothConnectClick(Sender: TObject);
     procedure RefreshBluetoothUI();
 
     // Sound Event Handlers
-    procedure HandleTestSoundClick(Sender: TFtButton);
-    procedure HandleInputDeviceChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleInputVolumeChange(Sender: TFtSlider; AValue: Double);
-    procedure HandleInputMuteToggle(Sender: TFtSwitch; AToggled: Boolean);
+    procedure HandleTestSoundClick(Sender: TObject);
+    procedure HandleInputDeviceChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleInputVolumeChange(Sender: TObject; AValue: Double);
+    procedure HandleInputMuteToggle(Sender: TObject; AToggled: Boolean);
     procedure RefreshSoundUI();
 
     // Power Event Handlers
-    procedure HandleSegmentPowerModeSelect(Sender: TFtSegmentedControl; AIndex: Integer; const AText: string);
+    procedure HandleSegmentPowerModeSelect(Sender: TObject; AIndex: Integer; const AText: string);
     procedure RefreshPowerUI();
 
     // Appearance Event Handlers
-    procedure HandleStandardFontClick(Sender: TFtButton);
-    procedure HandleMonospaceFontClick(Sender: TFtButton);
+    procedure HandleStandardFontClick(Sender: TObject);
+    procedure HandleMonospaceFontClick(Sender: TObject);
     procedure RefreshAppearanceUI();
 
     // Displays Event Handlers
-    procedure HandleBrightnessChange(Sender: TFtSlider; AValue: Double);
-    procedure HandleDisplayApplyClick(Sender: TFtButton);
+    procedure HandleBrightnessChange(Sender: TObject; AValue: Double);
+    procedure HandleDisplayApplyClick(Sender: TObject);
     procedure RefreshDisplayUI();
     procedure UpdateRotationButtonStates(const ARotation: string);
     function GetSelectedDisplayName(): string;
 
     // Event Handlers
-    procedure HandleCategorySelect(Sender: TFtTreeView; Node: TFtTreeNode);
-    procedure HandleSearchChange(Sender: TFtWidget; const AText: string);
-    procedure HandleDarkModeToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleThemeLightClick(Sender: TFtButton);
-    procedure HandleThemeDarkClick(Sender: TFtButton);
-    procedure HandleAccentButtonClick(Sender: TFtButton);
-    procedure HandleRotateButtonClick(Sender: TFtButton);
-    procedure HandleAccentChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleWallpaperModeChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleChooseWallpaperClick(Sender: TFtButton);
-    procedure HandleWallpaperPresetClick(Sender: TFtButton);
+    procedure HandleCategorySelect(Sender: TObject; Node: TFtTreeNode);
+    procedure HandleSearchChange(Sender: TObject; const AText: string);
+    procedure HandleDarkModeToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleThemeLightClick(Sender: TObject);
+    procedure HandleThemeDarkClick(Sender: TObject);
+    procedure HandleAccentButtonClick(Sender: TObject);
+    procedure HandleRotateButtonClick(Sender: TObject);
+    procedure HandleAccentChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleWallpaperModeChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleChooseWallpaperClick(Sender: TObject);
+    procedure HandleWallpaperPresetClick(Sender: TObject);
     procedure HandleBackgroundServiceChange(Sender: TObject);
-    procedure HandleDisplayChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleResolutionChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleRefreshRateChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleScaleChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleSegmentScaleSelect(Sender: TFtSegmentedControl; AIndex: Integer; const AText: string);
-    procedure HandleNightLightToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleDockPositionChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleSegmentDockPositionSelect(Sender: TFtSegmentedControl; AIndex: Integer; const AText: string);
-    procedure HandleDockIconSizeChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleDockAutoHideToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleDockMarginChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleShowDesktopToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleClock24hToggle(Sender: TFtSwitch; AToggled: Boolean);
+    procedure HandleDisplayChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleResolutionChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleRefreshRateChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleScaleChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleSegmentScaleSelect(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleNightLightToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleDockPositionChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleSegmentDockPositionSelect(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleDockIconSizeChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleDockAutoHideToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleDockMarginChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleShowDesktopToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleClock24hToggle(Sender: TObject; AToggled: Boolean);
     procedure RefreshDesktopUI();
     procedure HandleDesktopServiceChange(Sender: TObject);
-    procedure HandleDisplayLanguageChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleRegionalFormatsChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleOutputDeviceChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleVolumeChange(Sender: TFtSlider; AValue: Double);
-    procedure HandleMuteToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleSoundEffectsToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandlePowerModeChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleScreenBlankChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleAutoSuspendToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandlePrimaryBtnChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandlePointerSpeedChange(Sender: TFtSlider; AValue: Double);
-    procedure HandleNaturalScrollToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleTapToClickToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleKeyboardLayoutChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleKeyDelayChange(Sender: TFtSlider; AValue: Double);
-    procedure HandleKeyRateChange(Sender: TFtSlider; AValue: Double);
-    procedure HandleSuperLauncherToggle(Sender: TFtSwitch; AToggled: Boolean);
-    procedure HandleBrowserChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleFileManagerChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleTerminalChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
-    procedure HandleEditorChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+    procedure HandleDisplayLanguageChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleRegionalFormatsChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleOutputDeviceChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleVolumeChange(Sender: TObject; AValue: Double);
+    procedure HandleMuteToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleSoundEffectsToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandlePowerModeChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleScreenBlankChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleAutoSuspendToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandlePrimaryBtnChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandlePointerSpeedChange(Sender: TObject; AValue: Double);
+    procedure HandleNaturalScrollToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleTapToClickToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleKeyboardLayoutChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleKeyDelayChange(Sender: TObject; AValue: Double);
+    procedure HandleKeyRateChange(Sender: TObject; AValue: Double);
+    procedure HandleSuperLauncherToggle(Sender: TObject; AToggled: Boolean);
+    procedure HandleBrowserChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleFileManagerChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleTerminalChange(Sender: TObject; AIndex: Integer; const AText: string);
+    procedure HandleEditorChange(Sender: TObject; AIndex: Integer; const AText: string);
   protected
     procedure DoMouseDown(AX, AY, AButton: Integer); override;
     procedure DoResize(ANewWidth, ANewHeight: Integer); override;
@@ -377,7 +377,7 @@ type
     property CmbAccent: TFtComboBox read FCmbAccent;
     property TxtWallpaperPath: TFtEntry read FTxtWallpaperPath;
     property ImgWallpaperThumb: TFtImage read FImgWallpaperThumb;
-    property LblWallpaperName: TFtText read FLblWallpaperName;
+    property LblWallpaperName: TFtLabel read FLblWallpaperName;
     property CardWallpaperPresets: TFtContainer read FCardWallpaperPresets;
     property CmbWallpaperMode: TFtComboBox read FCmbWallpaperMode;
     property BtnChooseWallpaper: TFtButton read FBtnChooseWallpaper;
@@ -618,7 +618,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwWlan := TFtSwitch(w);
-    FSwWlan.OnToggle := @HandleWlanToggle;
+    FSwWlan.OnChange := @HandleWlanToggle;
   end;
 
   w := FindWidget('containerWlanDisabled');
@@ -711,7 +711,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwWired := TFtSwitch(w);
-    FSwWired.OnToggle := @HandleWiredToggle;
+    FSwWired.OnChange := @HandleWiredToggle;
   end;
 
   w := FindWidget('containerWiredDisabled');
@@ -740,28 +740,28 @@ begin
   if w is TFtLabel then
   begin
     FLblWiredSpeed := TFtLabel(w);
-    FLblWiredSpeed.Alignment := ftaRight;
+    FLblWiredSpeed.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblWiredIp');
   if w is TFtLabel then
   begin
     FLblWiredIp := TFtLabel(w);
-    FLblWiredIp.Alignment := ftaRight;
+    FLblWiredIp.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblWiredDns');
   if w is TFtLabel then
   begin
     FLblWiredDns := TFtLabel(w);
-    FLblWiredDns.Alignment := ftaRight;
+    FLblWiredDns.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblWiredMac');
   if w is TFtLabel then
   begin
     FLblWiredMac := TFtLabel(w);
-    FLblWiredMac.Alignment := ftaRight;
+    FLblWiredMac.Alignment := fttaRight;
   end;
 
   // Bluetooth controls
@@ -785,7 +785,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwBluetooth := TFtSwitch(w);
-    FSwBluetooth.OnToggle := @HandleBluetoothToggle;
+    FSwBluetooth.OnChange := @HandleBluetoothToggle;
   end;
 
   w := FindWidget('containerBluetoothDisabled');
@@ -850,7 +850,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwDarkMode := TFtSwitch(w);
-    FSwDarkMode.OnToggle := @HandleDarkModeToggle;
+    FSwDarkMode.OnChange := @HandleDarkModeToggle;
   end;
 
   w := FindWidget('cmbAccent');
@@ -1018,7 +1018,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwNightLight := TFtSwitch(w);
-    FSwNightLight.OnToggle := @HandleNightLightToggle;
+    FSwNightLight.OnChange := @HandleNightLightToggle;
   end;
 
   // Background & Wallpaper controls
@@ -1026,7 +1026,7 @@ begin
   if w is TFtImage then FImgWallpaperThumb := TFtImage(w);
 
   w := FindWidget('lblWallpaperName');
-  if w is TFtText then FLblWallpaperName := TFtText(w);
+  if w is TFtLabel then FLblWallpaperName := TFtLabel(w);
 
   w := FindWidget('cardWallpaperPresets');
   if w is TFtContainer then FCardWallpaperPresets := TFtContainer(w);
@@ -1059,7 +1059,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwDockAutoHide := TFtSwitch(w);
-    FSwDockAutoHide.OnToggle := @HandleDockAutoHideToggle;
+    FSwDockAutoHide.OnChange := @HandleDockAutoHideToggle;
   end;
 
   w := FindWidget('cmbDockMargin');
@@ -1073,14 +1073,14 @@ begin
   if w is TFtSwitch then
   begin
     FSwShowDesktopBtn := TFtSwitch(w);
-    FSwShowDesktopBtn.OnToggle := @HandleShowDesktopToggle;
+    FSwShowDesktopBtn.OnChange := @HandleShowDesktopToggle;
   end;
 
   w := FindWidget('swClock24h');
   if w is TFtSwitch then
   begin
     FSwClock24h := TFtSwitch(w);
-    FSwClock24h.OnToggle := @HandleClock24hToggle;
+    FSwClock24h.OnChange := @HandleClock24hToggle;
   end;
 
   DesktopService().OnChange := @HandleDesktopServiceChange;
@@ -1123,7 +1123,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwMute := TFtSwitch(w);
-    FSwMute.OnToggle := @HandleMuteToggle;
+    FSwMute.OnChange := @HandleMuteToggle;
   end;
 
   w := FindWidget('btnTestSound');
@@ -1155,14 +1155,14 @@ begin
   if w is TFtSwitch then
   begin
     FSwInputMute := TFtSwitch(w);
-    FSwInputMute.OnToggle := @HandleInputMuteToggle;
+    FSwInputMute.OnChange := @HandleInputMuteToggle;
   end;
 
   w := FindWidget('swSoundEffects');
   if w is TFtSwitch then
   begin
     FSwSoundEffects := TFtSwitch(w);
-    FSwSoundEffects.OnToggle := @HandleSoundEffectsToggle;
+    FSwSoundEffects.OnChange := @HandleSoundEffectsToggle;
   end;
 
   // Power controls
@@ -1206,7 +1206,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwAutoSuspend := TFtSwitch(w);
-    FSwAutoSuspend.OnToggle := @HandleAutoSuspendToggle;
+    FSwAutoSuspend.OnChange := @HandleAutoSuspendToggle;
   end;
 
   w := FindWidget('lblMaxCapacity');
@@ -1235,14 +1235,14 @@ begin
   if w is TFtSwitch then
   begin
     FSwNaturalScroll := TFtSwitch(w);
-    FSwNaturalScroll.OnToggle := @HandleNaturalScrollToggle;
+    FSwNaturalScroll.OnChange := @HandleNaturalScrollToggle;
   end;
 
   w := FindWidget('swTapToClick');
   if w is TFtSwitch then
   begin
     FSwTapToClick := TFtSwitch(w);
-    FSwTapToClick.OnToggle := @HandleTapToClickToggle;
+    FSwTapToClick.OnChange := @HandleTapToClickToggle;
   end;
 
   // Keyboard controls
@@ -1273,7 +1273,7 @@ begin
   if w is TFtSwitch then
   begin
     FSwSuperLauncher := TFtSwitch(w);
-    FSwSuperLauncher.OnToggle := @HandleSuperLauncherToggle;
+    FSwSuperLauncher.OnChange := @HandleSuperLauncherToggle;
   end;
 
   // Application controls
@@ -1319,63 +1319,63 @@ begin
   if w is TFtLabel then
   begin
     FLblAboutDeviceName := TFtLabel(w);
-    FLblAboutDeviceName.Alignment := ftaRight;
+    FLblAboutDeviceName.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblAboutHardware');
   if w is TFtLabel then
   begin
     FLblAboutHardware := TFtLabel(w);
-    FLblAboutHardware.Alignment := ftaRight;
+    FLblAboutHardware.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblAboutCpu');
   if w is TFtLabel then
   begin
     FLblAboutCpu := TFtLabel(w);
-    FLblAboutCpu.Alignment := ftaRight;
+    FLblAboutCpu.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblAboutMem');
   if w is TFtLabel then
   begin
     FLblAboutMem := TFtLabel(w);
-    FLblAboutMem.Alignment := ftaRight;
+    FLblAboutMem.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblAboutDisk');
   if w is TFtLabel then
   begin
     FLblAboutDisk := TFtLabel(w);
-    FLblAboutDisk.Alignment := ftaRight;
+    FLblAboutDisk.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblAboutOs');
   if w is TFtLabel then
   begin
     FLblAboutOs := TFtLabel(w);
-    FLblAboutOs.Alignment := ftaRight;
+    FLblAboutOs.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblAboutWindowing');
   if w is TFtLabel then
   begin
     FLblAboutWindowing := TFtLabel(w);
-    FLblAboutWindowing.Alignment := ftaRight;
+    FLblAboutWindowing.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblAboutDesktopSuite');
   if w is TFtLabel then
   begin
     FLblAboutDesktopSuite := TFtLabel(w);
-    FLblAboutDesktopSuite.Alignment := ftaRight;
+    FLblAboutDesktopSuite.Alignment := fttaRight;
   end;
 
   w := FindWidget('lblAboutKernel');
   if w is TFtLabel then
   begin
     FLblAboutKernel := TFtLabel(w);
-    FLblAboutKernel.Alignment := ftaRight;
+    FLblAboutKernel.Alignment := fttaRight;
   end;
 end;
 
@@ -1708,13 +1708,13 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleCategorySelect(Sender: TFtTreeView; Node: TFtTreeNode);
+procedure TConfigSamaWindow.HandleCategorySelect(Sender: TObject; Node: TFtTreeNode);
 begin
   if Node = nil then Exit();
   SelectCategoryByName(Node.Text);
 end;
 
-procedure TConfigSamaWindow.HandleSearchChange(Sender: TFtWidget; const AText: string);
+procedure TConfigSamaWindow.HandleSearchChange(Sender: TObject; const AText: string);
 var
   q: string;
 begin
@@ -1775,7 +1775,7 @@ begin
   if FCategoryTree <> nil then FCategoryTree.Invalidate();
 end;
 
-procedure TConfigSamaWindow.HandleThemeLightClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleThemeLightClick(Sender: TObject);
 begin
   if FSwDarkMode <> nil then
   begin
@@ -1784,7 +1784,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleThemeDarkClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleThemeDarkClick(Sender: TObject);
 begin
   if FSwDarkMode <> nil then
   begin
@@ -1793,12 +1793,12 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleAccentButtonClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleAccentButtonClick(Sender: TObject);
 var
   colorName: string;
 begin
   if Sender = nil then Exit();
-  case Sender.Tag of
+  case TFtButton(Sender).Tag of
     1: colorName := 'Blue';
     2: colorName := 'Purple';
     3: colorName := 'Pink';
@@ -1818,7 +1818,7 @@ begin
     FCmbAccent.Text := colorName;
 end;
 
-procedure TConfigSamaWindow.HandleDarkModeToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleDarkModeToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls or (FSettings = nil) then Exit();
   FSettings.DarkMode := AToggled;
@@ -1829,20 +1829,20 @@ begin
   Invalidate();
 end;
 
-procedure TConfigSamaWindow.HandleAccentChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleAccentChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
   FSettings.AccentColor := AText;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleWallpaperModeChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleWallpaperModeChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FUpdatingControls then Exit();
   BackgroundService().SetWallpaperMode(LowerCase(AText));
 end;
 
-procedure TConfigSamaWindow.HandleChooseWallpaperClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleChooseWallpaperClick(Sender: TObject);
 var
   picked: string;
 begin
@@ -1854,13 +1854,13 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleWallpaperPresetClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleWallpaperPresetClick(Sender: TObject);
 var
   idx: Integer;
   item: TWallpaperItem;
 begin
   if Sender = nil then Exit();
-  idx := Sender.Tag;
+  idx := TFtButton(Sender).Tag;
   item := BackgroundService().GetWallpaper(idx);
   if item.Path <> '' then
     BackgroundService().SetWallpaperPath(item.Path);
@@ -1968,7 +1968,7 @@ begin
 
           btn := TFtButton.Create(FCardWallpaperPresets, itemX, itemY, cardW, cardH, item.Name);
           btn.Tag := i;
-          btn.IconPosition := ftipTop;
+          btn.IconPosition := ftbipTop;
           btn.SetIconSize(180, 96);
           btn.OnClick := @HandleWallpaperPresetClick;
 
@@ -2049,13 +2049,13 @@ begin
     FBtnRotate270.Flat := (r <> 'right');
 end;
 
-procedure TConfigSamaWindow.HandleRotateButtonClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleRotateButtonClick(Sender: TObject);
 var
   dev, rot: string;
 begin
   if Sender = nil then Exit();
   dev := GetSelectedDisplayName();
-  case Sender.Tag of
+  case TFtButton(Sender).Tag of
     0: rot := 'normal';
     1: rot := 'left';
     2: rot := 'inverted';
@@ -2066,7 +2066,7 @@ begin
   RefreshDisplayUI();
 end;
 
-procedure TConfigSamaWindow.HandleBrightnessChange(Sender: TFtSlider; AValue: Double);
+procedure TConfigSamaWindow.HandleBrightnessChange(Sender: TObject; AValue: Double);
 var
   dev: string;
   pct: Integer;
@@ -2077,13 +2077,13 @@ begin
   DisplayService().SetBrightness(dev, pct);
 end;
 
-procedure TConfigSamaWindow.HandleDisplayChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleDisplayChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FUpdatingControls then Exit();
   RefreshDisplayUI();
 end;
 
-procedure TConfigSamaWindow.HandleResolutionChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleResolutionChange(Sender: TObject; AIndex: Integer; const AText: string);
 var
   dev, resText, sW, sH: string;
   p, pX, w, h: Integer;
@@ -2146,7 +2146,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleRefreshRateChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleRefreshRateChange(Sender: TObject; AIndex: Integer; const AText: string);
 var
   p, rate: Integer;
   rateStr: string;
@@ -2161,7 +2161,7 @@ begin
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleDisplayApplyClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleDisplayApplyClick(Sender: TObject);
 var
   dev, resText, sW, sH, rateStr: string;
   p, pX, w, h: Integer;
@@ -2382,19 +2382,19 @@ begin
   Invalidate();
 end;
 
-procedure TConfigSamaWindow.HandleWiredToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleWiredToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls then Exit();
   WiredService().SetWiredEnabled(AToggled);
   RefreshWiredUI();
 end;
 
-procedure TConfigSamaWindow.HandleWiredRefresh(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleWiredRefresh(Sender: TObject);
 begin
   RefreshWiredUI();
 end;
 
-procedure TConfigSamaWindow.HandleWiredConnectClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleWiredConnectClick(Sender: TObject);
 var
   primary: TWiredInterface;
 begin
@@ -2450,7 +2450,7 @@ begin
         FLblWiredStatus.Text := 'Connected';
       if Assigned(FBtnWiredConnect) then
       begin
-        FBtnWiredConnect.Caption := 'Disconnect';
+        FBtnWiredConnect.Text := 'Disconnect';
         FBtnWiredConnect.Visible := True;
       end;
     end
@@ -2462,7 +2462,7 @@ begin
           FLblWiredStatus.Text := 'Cable plugged in • Disconnected';
         if Assigned(FBtnWiredConnect) then
         begin
-          FBtnWiredConnect.Caption := 'Connect';
+          FBtnWiredConnect.Text := 'Connect';
           FBtnWiredConnect.Visible := True;
         end;
       end
@@ -2542,7 +2542,7 @@ begin
   Invalidate();
 end;
 
-procedure TConfigSamaWindow.HandleScaleChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleScaleChange(Sender: TObject; AIndex: Integer; const AText: string);
 var
   p, scaleVal: Integer;
   scaleStr: string;
@@ -2557,7 +2557,7 @@ begin
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleSegmentScaleSelect(Sender: TFtSegmentedControl; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleSegmentScaleSelect(Sender: TObject; AIndex: Integer; const AText: string);
 var
   p, scaleVal: Integer;
   scaleStr: string;
@@ -2572,7 +2572,7 @@ begin
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleNightLightToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleNightLightToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FSettings = nil then Exit();
   FSettings.NightLight := AToggled;
@@ -2636,14 +2636,14 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleDockPositionChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleDockPositionChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FUpdatingControls then Exit();
   DesktopService().SetDockPosition(AText);
   RefreshDesktopUI();
 end;
 
-procedure TConfigSamaWindow.HandleSegmentDockPositionSelect(Sender: TFtSegmentedControl; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleSegmentDockPositionSelect(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FUpdatingControls then Exit();
   case AIndex of
@@ -2654,17 +2654,17 @@ begin
   RefreshDesktopUI();
 end;
 
-procedure TConfigSamaWindow.HandleDisplayLanguageChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleDisplayLanguageChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
 end;
 
-procedure TConfigSamaWindow.HandleRegionalFormatsChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleRegionalFormatsChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
 end;
 
-procedure TConfigSamaWindow.HandleDockIconSizeChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleDockIconSizeChange(Sender: TObject; AIndex: Integer; const AText: string);
 var
   p, sizeVal: Integer;
   sizeStr: string;
@@ -2679,14 +2679,14 @@ begin
   RefreshDesktopUI();
 end;
 
-procedure TConfigSamaWindow.HandleDockAutoHideToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleDockAutoHideToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls then Exit();
   DesktopService().SetDockAutoHide(AToggled);
   RefreshDesktopUI();
 end;
 
-procedure TConfigSamaWindow.HandleDockMarginChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleDockMarginChange(Sender: TObject; AIndex: Integer; const AText: string);
 var
   p, marginVal: Integer;
   mStr: string;
@@ -2701,14 +2701,14 @@ begin
   RefreshDesktopUI();
 end;
 
-procedure TConfigSamaWindow.HandleShowDesktopToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleShowDesktopToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls then Exit();
   DesktopService().SetShowDesktopButton(AToggled);
   RefreshDesktopUI();
 end;
 
-procedure TConfigSamaWindow.HandleClock24hToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleClock24hToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls then Exit();
   if AToggled then
@@ -2718,7 +2718,7 @@ begin
   RefreshDesktopUI();
 end;
 
-procedure TConfigSamaWindow.HandleOutputDeviceChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleOutputDeviceChange(Sender: TObject; AIndex: Integer; const AText: string);
 var
   outputs: TSoundDeviceArray;
 begin
@@ -2735,7 +2735,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleVolumeChange(Sender: TFtSlider; AValue: Double);
+procedure TConfigSamaWindow.HandleVolumeChange(Sender: TObject; AValue: Double);
 var
   vol: Integer;
 begin
@@ -2751,7 +2751,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleMuteToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleMuteToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls then Exit();
   SoundService().SetOutputMuted(AToggled);
@@ -2762,12 +2762,12 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleTestSoundClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleTestSoundClick(Sender: TObject);
 begin
   SoundService().PlayTestSound();
 end;
 
-procedure TConfigSamaWindow.HandleInputDeviceChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleInputDeviceChange(Sender: TObject; AIndex: Integer; const AText: string);
 var
   inputs: TSoundDeviceArray;
 begin
@@ -2784,7 +2784,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleInputVolumeChange(Sender: TFtSlider; AValue: Double);
+procedure TConfigSamaWindow.HandleInputVolumeChange(Sender: TObject; AValue: Double);
 var
   vol: Integer;
 begin
@@ -2800,7 +2800,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleInputMuteToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleInputMuteToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls then Exit();
   SoundService().SetInputMuted(AToggled);
@@ -2811,7 +2811,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleSoundEffectsToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleSoundEffectsToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls then Exit();
   SoundService().SetSoundEffectsEnabled(AToggled);
@@ -2886,7 +2886,7 @@ begin
   Invalidate();
 end;
 
-procedure TConfigSamaWindow.HandlePowerModeChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandlePowerModeChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FUpdatingControls or (FSettings = nil) then Exit();
   PowerService().SetPowerMode(AText);
@@ -2903,7 +2903,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleSegmentPowerModeSelect(Sender: TFtSegmentedControl; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleSegmentPowerModeSelect(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FUpdatingControls or (FSettings = nil) then Exit();
   PowerService().SetPowerMode(AText);
@@ -2913,7 +2913,7 @@ begin
     FCmbPowerMode.Text := AText;
 end;
 
-procedure TConfigSamaWindow.HandleScreenBlankChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleScreenBlankChange(Sender: TObject; AIndex: Integer; const AText: string);
 var
   delayVal: Integer;
 begin
@@ -2931,7 +2931,7 @@ begin
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleAutoSuspendToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleAutoSuspendToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls or (FSettings = nil) then Exit();
   PowerService().SetAutoSuspendEnabled(AToggled);
@@ -3013,7 +3013,7 @@ begin
   Invalidate();
 end;
 
-procedure TConfigSamaWindow.HandleBluetoothToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleBluetoothToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FUpdatingControls then Exit();
   BluetoothService().SetBluetoothEnabled(AToggled);
@@ -3025,19 +3025,19 @@ begin
   RefreshBluetoothUI();
 end;
 
-procedure TConfigSamaWindow.HandleBluetoothScanClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleBluetoothScanClick(Sender: TObject);
 begin
   BluetoothService().StartScan();
   RefreshBluetoothUI();
 end;
 
-procedure TConfigSamaWindow.HandleBluetoothConnectClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleBluetoothConnectClick(Sender: TObject);
 var
   devs: TBluetoothDeviceArray;
   idx: Integer;
 begin
   if Sender = nil then Exit();
-  idx := Sender.Tag;
+  idx := TFtButton(Sender).Tag;
   devs := BluetoothService().GetDevices();
   if (idx >= 0) and (idx < Length(devs)) then
   begin
@@ -3090,19 +3090,19 @@ begin
       statusStr := 'Connected';
       if devs[0].Battery >= 0 then
         statusStr := statusStr + ' • ' + IntToStr(devs[0].Battery) + '% Battery';
-      if Assigned(FBtnBtConnect0) then FBtnBtConnect0.Caption := 'Disconnect';
+      if Assigned(FBtnBtConnect0) then FBtnBtConnect0.Text := 'Disconnect';
     end
     else if devs[0].Paired then
     begin
       statusStr := 'Paired';
       if devs[0].Battery >= 0 then
         statusStr := statusStr + ' • ' + IntToStr(devs[0].Battery) + '% Battery';
-      if Assigned(FBtnBtConnect0) then FBtnBtConnect0.Caption := 'Connect';
+      if Assigned(FBtnBtConnect0) then FBtnBtConnect0.Text := 'Connect';
     end
     else
     begin
       statusStr := 'Ready to pair';
-      if Assigned(FBtnBtConnect0) then FBtnBtConnect0.Caption := 'Pair';
+      if Assigned(FBtnBtConnect0) then FBtnBtConnect0.Text := 'Pair';
     end;
     if Assigned(FLblBtStatus0) then FLblBtStatus0.Text := statusStr;
     if Assigned(FRowBtDev0) then FRowBtDev0.Visible := True;
@@ -3117,19 +3117,19 @@ begin
       statusStr := 'Connected';
       if devs[1].Battery >= 0 then
         statusStr := statusStr + ' • ' + IntToStr(devs[1].Battery) + '% Battery';
-      if Assigned(FBtnBtConnect1) then FBtnBtConnect1.Caption := 'Disconnect';
+      if Assigned(FBtnBtConnect1) then FBtnBtConnect1.Text := 'Disconnect';
     end
     else if devs[1].Paired then
     begin
       statusStr := 'Paired';
       if devs[1].Battery >= 0 then
         statusStr := statusStr + ' • ' + IntToStr(devs[1].Battery) + '% Battery';
-      if Assigned(FBtnBtConnect1) then FBtnBtConnect1.Caption := 'Connect';
+      if Assigned(FBtnBtConnect1) then FBtnBtConnect1.Text := 'Connect';
     end
     else
     begin
       statusStr := 'Ready to pair';
-      if Assigned(FBtnBtConnect1) then FBtnBtConnect1.Caption := 'Pair';
+      if Assigned(FBtnBtConnect1) then FBtnBtConnect1.Text := 'Pair';
     end;
     if Assigned(FLblBtStatus1) then FLblBtStatus1.Text := statusStr;
     if Assigned(FRowBtDev1) then FRowBtDev1.Visible := True;
@@ -3144,19 +3144,19 @@ begin
       statusStr := 'Connected';
       if devs[2].Battery >= 0 then
         statusStr := statusStr + ' • ' + IntToStr(devs[2].Battery) + '% Battery';
-      if Assigned(FBtnBtConnect2) then FBtnBtConnect2.Caption := 'Disconnect';
+      if Assigned(FBtnBtConnect2) then FBtnBtConnect2.Text := 'Disconnect';
     end
     else if devs[2].Paired then
     begin
       statusStr := 'Paired';
       if devs[2].Battery >= 0 then
         statusStr := statusStr + ' • ' + IntToStr(devs[2].Battery) + '% Battery';
-      if Assigned(FBtnBtConnect2) then FBtnBtConnect2.Caption := 'Connect';
+      if Assigned(FBtnBtConnect2) then FBtnBtConnect2.Text := 'Connect';
     end
     else
     begin
       statusStr := 'Ready to pair';
-      if Assigned(FBtnBtConnect2) then FBtnBtConnect2.Caption := 'Pair';
+      if Assigned(FBtnBtConnect2) then FBtnBtConnect2.Text := 'Pair';
     end;
     if Assigned(FLblBtStatus2) then FLblBtStatus2.Text := statusStr;
     if Assigned(FRowBtDev2) then FRowBtDev2.Visible := True;
@@ -3174,9 +3174,9 @@ begin
     if Assigned(FCmbAccent) then
       FCmbAccent.Text := FSettings.AccentColor;
     if Assigned(FBtnStandardFont) then
-      FBtnStandardFont.Caption := FSettings.StandardFont;
+      FBtnStandardFont.Text := FSettings.StandardFont;
     if Assigned(FBtnMonospaceFont) then
-      FBtnMonospaceFont.Caption := FSettings.MonospaceFont;
+      FBtnMonospaceFont.Text := FSettings.MonospaceFont;
 
     if Assigned(FBtnThemeLight) and Assigned(FBtnThemeDark) then
     begin
@@ -3201,7 +3201,7 @@ begin
   Invalidate();
 end;
 
-procedure TConfigSamaWindow.HandleStandardFontClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleStandardFontClick(Sender: TObject);
 var
   cur: string;
 begin
@@ -3216,11 +3216,11 @@ begin
   FSettings.StandardFont := cur;
   FSettings.Save();
   if Assigned(FBtnStandardFont) then
-    FBtnStandardFont.Caption := cur;
+    FBtnStandardFont.Text := cur;
   Invalidate();
 end;
 
-procedure TConfigSamaWindow.HandleMonospaceFontClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleMonospaceFontClick(Sender: TObject);
 var
   cur: string;
 begin
@@ -3234,7 +3234,7 @@ begin
   FSettings.MonospaceFont := cur;
   FSettings.Save();
   if Assigned(FBtnMonospaceFont) then
-    FBtnMonospaceFont.Caption := cur;
+    FBtnMonospaceFont.Text := cur;
   Invalidate();
 end;
 
@@ -3248,84 +3248,84 @@ begin
   HandleMonospaceFontClick(FBtnMonospaceFont);
 end;
 
-procedure TConfigSamaWindow.HandlePrimaryBtnChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandlePrimaryBtnChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
   FSettings.PrimaryButton := AText;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandlePointerSpeedChange(Sender: TFtSlider; AValue: Double);
+procedure TConfigSamaWindow.HandlePointerSpeedChange(Sender: TObject; AValue: Double);
 begin
   if FSettings = nil then Exit();
   FSettings.PointerSpeed := Round(AValue);
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleNaturalScrollToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleNaturalScrollToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FSettings = nil then Exit();
   FSettings.NaturalScrolling := AToggled;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleTapToClickToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleTapToClickToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FSettings = nil then Exit();
   FSettings.TapToClick := AToggled;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleKeyboardLayoutChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleKeyboardLayoutChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
   FSettings.KeyboardLayout := AText;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleKeyDelayChange(Sender: TFtSlider; AValue: Double);
+procedure TConfigSamaWindow.HandleKeyDelayChange(Sender: TObject; AValue: Double);
 begin
   if FSettings = nil then Exit();
   FSettings.KeyRepeatDelay := Round(AValue);
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleKeyRateChange(Sender: TFtSlider; AValue: Double);
+procedure TConfigSamaWindow.HandleKeyRateChange(Sender: TObject; AValue: Double);
 begin
   if FSettings = nil then Exit();
   FSettings.KeyRepeatRate := Round(AValue);
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleSuperLauncherToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleSuperLauncherToggle(Sender: TObject; AToggled: Boolean);
 begin
   if FSettings = nil then Exit();
   FSettings.SuperKeyLauncher := AToggled;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleBrowserChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleBrowserChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
   FSettings.DefaultBrowser := AText;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleFileManagerChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleFileManagerChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
   FSettings.DefaultFileManager := AText;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleTerminalChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleTerminalChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
   FSettings.DefaultTerminal := AText;
   FSettings.Save();
 end;
 
-procedure TConfigSamaWindow.HandleEditorChange(Sender: TFtComboBox; AIndex: Integer; const AText: string);
+procedure TConfigSamaWindow.HandleEditorChange(Sender: TObject; AIndex: Integer; const AText: string);
 begin
   if FSettings = nil then Exit();
   FSettings.DefaultTextEditor := AText;
@@ -3334,7 +3334,7 @@ end;
 
 // ── WLAN Service & Dialog Handlers ──
 
-procedure TConfigSamaWindow.HandlePasswordPromptConnect(Sender: TFtButton);
+procedure TConfigSamaWindow.HandlePasswordPromptConnect(Sender: TObject);
 begin
   FPwdSubmitted := True;
   if Assigned(FPwdDialog) then
@@ -3344,7 +3344,7 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandlePasswordPromptCancel(Sender: TFtButton);
+procedure TConfigSamaWindow.HandlePasswordPromptCancel(Sender: TObject);
 begin
   FPwdSubmitted := False;
   if Assigned(FPwdDialog) then
@@ -3354,18 +3354,18 @@ begin
   end;
 end;
 
-procedure TConfigSamaWindow.HandleWlanToggle(Sender: TFtSwitch; AToggled: Boolean);
+procedure TConfigSamaWindow.HandleWlanToggle(Sender: TObject; AToggled: Boolean);
 begin
   WlanService().SetWifiEnabled(AToggled);
   RefreshWlanUI(False);
 end;
 
-procedure TConfigSamaWindow.HandleWlanRescan(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleWlanRescan(Sender: TObject);
 begin
   RefreshWlanUI(True);
 end;
 
-procedure TConfigSamaWindow.HandleConnectedDetails(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleConnectedDetails(Sender: TObject);
 var
   det: TWlanConnectionDetails;
 begin
@@ -3374,19 +3374,19 @@ begin
     ShowNetworkDetailsDialog(det.Ssid);
 end;
 
-procedure TConfigSamaWindow.HandleConnectedDisconnect(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleConnectedDisconnect(Sender: TObject);
 begin
   WlanService().Disconnect();
   RefreshWlanUI(False);
 end;
 
-procedure TConfigSamaWindow.HandleRowConnectClick(Sender: TFtButton);
+procedure TConfigSamaWindow.HandleRowConnectClick(Sender: TObject);
 var
   idx: Integer;
   net: TWlanNetwork;
 begin
   if Sender = nil then Exit();
-  idx := Sender.Tag;
+  idx := TFtButton(Sender).Tag;
   if (idx < 0) or (idx > 5) then Exit();
 
   net := FWlanRows[idx].Network;
@@ -3509,11 +3509,11 @@ begin
       if Assigned(FWlanRows[i].BtnConnect) then
       begin
         if nets[i].IsConnected then
-          FWlanRows[i].BtnConnect.Caption := 'Connected'
+          FWlanRows[i].BtnConnect.Text := 'Connected'
         else if nets[i].IsSaved then
-          FWlanRows[i].BtnConnect.Caption := 'Connect'
+          FWlanRows[i].BtnConnect.Text := 'Connect'
         else
-          FWlanRows[i].BtnConnect.Caption := 'Connect';
+          FWlanRows[i].BtnConnect.Text := 'Connect';
       end;
       if Assigned(FWlanRows[i].Divider) then
         FWlanRows[i].Divider.Visible := (i < 5);

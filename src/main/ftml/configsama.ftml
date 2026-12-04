@@ -20,7 +20,7 @@ Window {
     padding: 0;
     drawFrame: false;
 
-    Text {
+    Label {
       id: appTitle;
       anchors.top: parent.top;
       anchors.topMargin: 18;
@@ -114,7 +114,7 @@ Window {
       height: 58;
       drawFrame: false;
 
-      Text {
+      Label {
         id: sectionTitle;
         anchors.left: parent.left;
         anchors.leftMargin: 36;
@@ -155,7 +155,7 @@ Window {
           padding: 0;
           drawFrame: false;
 
-          Text {
+          Label {
             id: lblWlanTitle;
             anchors.left: parent.left;
             anchors.leftMargin: 18;
@@ -167,7 +167,7 @@ Window {
             selectable: false;
           }
 
-          Text {
+          Label {
             id: lblWlanStatus;
             anchors.left: parent.left;
             anchors.leftMargin: 18;
@@ -215,7 +215,7 @@ Window {
           visible: false;
           drawFrame: false;
 
-          Text {
+          Label {
             id: lblWlanDisabled;
             anchors.horizontalCenter: parent.horizontalCenter;
             anchors.verticalCenter: parent.verticalCenter;
@@ -250,7 +250,7 @@ Window {
             anchors.verticalCenter: parent.verticalCenter;
           }
 
-          Text {
+          Label {
             id: lblConnSsid;
             anchors.left: parent.left;
             anchors.leftMargin: 48;
@@ -262,7 +262,7 @@ Window {
             selectable: false;
           }
 
-          Text {
+          Label {
             id: lblConnDetails;
             anchors.left: parent.left;
             anchors.leftMargin: 48;
@@ -331,7 +331,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -340,7 +340,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblScanStatus;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -381,7 +381,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblNetSsid0;
               anchors.left: parent.left;
               anchors.leftMargin: 48;
@@ -391,7 +391,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblNetSignal0;
               anchors.right: imgNetLock0.left;
               anchors.rightMargin: 10;
@@ -453,7 +453,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblNetSsid1;
               anchors.left: parent.left;
               anchors.leftMargin: 48;
@@ -463,7 +463,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblNetSignal1;
               anchors.right: imgNetLock1.left;
               anchors.rightMargin: 10;
@@ -525,7 +525,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblNetSsid2;
               anchors.left: parent.left;
               anchors.leftMargin: 48;
@@ -535,7 +535,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblNetSignal2;
               anchors.right: imgNetLock2.left;
               anchors.rightMargin: 10;
@@ -597,7 +597,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblNetSsid3;
               anchors.left: parent.left;
               anchors.leftMargin: 48;
@@ -607,7 +607,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblNetSignal3;
               anchors.right: imgNetLock3.left;
               anchors.rightMargin: 10;
@@ -669,7 +669,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblNetSsid4;
               anchors.left: parent.left;
               anchors.leftMargin: 48;
@@ -679,7 +679,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblNetSignal4;
               anchors.right: imgNetLock4.left;
               anchors.rightMargin: 10;
@@ -741,7 +741,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblNetSsid5;
               anchors.left: parent.left;
               anchors.leftMargin: 48;
@@ -751,7 +751,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblNetSignal5;
               anchors.right: imgNetLock5.left;
               anchors.rightMargin: 10;
@@ -807,7 +807,7 @@ Window {
           height: 64;
           drawFrame: false;
 
-          Text {
+          Label {
             id: lblWiredTitle;
             anchors.top: parent.top;
             anchors.topMargin: 12;
@@ -819,7 +819,7 @@ Window {
             selectable: false;
           }
 
-          Text {
+          Label {
             id: lblWiredStatus;
             anchors.top: parent.top;
             anchors.topMargin: 33;
@@ -866,7 +866,7 @@ Window {
           visible: false;
           drawFrame: false;
 
-          Text {
+          Label {
             id: lblWiredDisabled;
             anchors.centerIn: parent;
             text: "Wired connection is turned off";
@@ -909,7 +909,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblWiredDevice;
               anchors.left: parent.left;
               anchors.leftMargin: 48;
@@ -952,7 +952,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -961,7 +961,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblWiredSpeed;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -996,7 +996,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -1005,7 +1005,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblWiredIp;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -1040,7 +1040,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -1049,7 +1049,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblWiredDns;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -1084,7 +1084,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -1093,7 +1093,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblWiredMac;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -1129,7 +1129,7 @@ Window {
           height: 64;
           drawFrame: false;
 
-          Text {
+          Label {
             id: lblBluetoothTitle;
             anchors.top: parent.top;
             anchors.topMargin: 12;
@@ -1141,7 +1141,7 @@ Window {
             selectable: false;
           }
 
-          Text {
+          Label {
             id: lblBluetoothStatus;
             anchors.top: parent.top;
             anchors.topMargin: 33;
@@ -1188,7 +1188,7 @@ Window {
           visible: false;
           drawFrame: false;
 
-          Text {
+          Label {
             id: lblBluetoothDisabled;
             anchors.centerIn: parent;
             text: "Bluetooth is turned off";
@@ -1231,7 +1231,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblBtName0;
               anchors.top: parent.top;
               anchors.topMargin: 8;
@@ -1243,7 +1243,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblBtStatus0;
               anchors.top: parent.top;
               anchors.topMargin: 29;
@@ -1299,7 +1299,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblBtName1;
               anchors.top: parent.top;
               anchors.topMargin: 8;
@@ -1311,7 +1311,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblBtStatus1;
               anchors.top: parent.top;
               anchors.topMargin: 29;
@@ -1367,7 +1367,7 @@ Window {
               anchors.verticalCenter: parent.verticalCenter;
             }
 
-            Text {
+            Label {
               id: lblBtName2;
               anchors.top: parent.top;
               anchors.topMargin: 8;
@@ -1379,7 +1379,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblBtStatus2;
               anchors.top: parent.top;
               anchors.topMargin: 29;
@@ -1426,7 +1426,7 @@ Window {
           height: 80;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -1484,7 +1484,7 @@ Window {
           height: 246;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -1504,7 +1504,7 @@ Window {
             height: 48;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -1545,7 +1545,7 @@ Window {
             height: 48;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -1586,7 +1586,7 @@ Window {
             height: 48;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -1627,7 +1627,7 @@ Window {
             height: 48;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -1642,7 +1642,7 @@ Window {
               anchors.rightMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
               height: 30;
-              spacing: 6;
+              gap: 6;
 
               Button {
                 id: btnRotate0;
@@ -1689,7 +1689,7 @@ Window {
           height: 96;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -1726,7 +1726,7 @@ Window {
           height: 52;
           drawFrame: false;
 
-          Text {
+          Label {
             id: lblDisplayInfo;
             anchors.left: parent.left;
             anchors.leftMargin: 18;
@@ -1769,7 +1769,7 @@ Window {
           height: 220;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -1787,7 +1787,7 @@ Window {
             anchors.left: parent.left;
             anchors.leftMargin: 18;
             height: 118;
-            spacing: 20;
+            gap: 20;
 
             Container {
               id: cardThemeLight;
@@ -1808,7 +1808,7 @@ Window {
                 styleClass: "theme-preview-btn";
               }
 
-              Text {
+              Label {
                 anchors.bottom: parent.bottom;
                 anchors.bottomMargin: 2;
                 anchors.horizontalCenter: parent.horizontalCenter;
@@ -1837,7 +1837,7 @@ Window {
                 styleClass: "theme-preview-btn";
               }
 
-              Text {
+              Label {
                 anchors.bottom: parent.bottom;
                 anchors.bottomMargin: 2;
                 anchors.horizontalCenter: parent.horizontalCenter;
@@ -1869,7 +1869,7 @@ Window {
             height: 46;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -1903,7 +1903,7 @@ Window {
           height: 94;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -1920,7 +1920,7 @@ Window {
             anchors.left: parent.left;
             anchors.leftMargin: 18;
             height: 36;
-            spacing: 12;
+            gap: 12;
 
             Button {
               id: btnAccentMulti;
@@ -1993,7 +1993,7 @@ Window {
           height: 140;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -2013,7 +2013,7 @@ Window {
             height: 46;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -2055,7 +2055,7 @@ Window {
             height: 46;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -2099,7 +2099,7 @@ Window {
           height: 190;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -2126,7 +2126,7 @@ Window {
             }
           }
 
-          Text {
+          Label {
             id: lblWallpaperName;
             anchors.top: parent.top;
             anchors.topMargin: 40;
@@ -2180,7 +2180,7 @@ Window {
             height: 48;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -2214,7 +2214,7 @@ Window {
           height: 500;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -2247,7 +2247,7 @@ Window {
           height: 262;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -2267,7 +2267,7 @@ Window {
             height: 48;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -2315,7 +2315,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2326,7 +2326,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2370,7 +2370,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2381,7 +2381,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2424,7 +2424,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2435,7 +2435,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2472,7 +2472,7 @@ Window {
           height: 158;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -2492,7 +2492,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2503,7 +2503,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2546,7 +2546,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2557,7 +2557,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2612,7 +2612,7 @@ Window {
             styleClass: "avatar-badge";
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.centerIn: parent;
               text: "A";
               font: "Sans:bold 20";
@@ -2621,7 +2621,7 @@ Window {
             }
           }
 
-          Text {
+          Label {
             id: lblUserFullName;
             anchors.top: parent.top;
             anchors.topMargin: 20;
@@ -2632,7 +2632,7 @@ Window {
             selectable: false;
           }
 
-          Text {
+          Label {
             id: lblUserRoleInfo;
             anchors.top: lblUserFullName.bottom;
             anchors.topMargin: 4;
@@ -2667,7 +2667,7 @@ Window {
           height: 206;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -2687,7 +2687,7 @@ Window {
             height: 48;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -2696,7 +2696,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.right: parent.right;
               anchors.rightMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -2734,7 +2734,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2745,7 +2745,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2789,7 +2789,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2800,7 +2800,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2846,7 +2846,7 @@ Window {
           height: 158;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -2866,7 +2866,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2877,7 +2877,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2921,7 +2921,7 @@ Window {
             height: 54;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2932,7 +2932,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.top: parent.top;
@@ -2969,7 +2969,7 @@ Window {
           height: 162;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -2989,7 +2989,7 @@ Window {
             height: 38;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -2999,7 +2999,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.right: parent.right;
               anchors.rightMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3030,7 +3030,7 @@ Window {
             height: 38;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3040,7 +3040,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.right: parent.right;
               anchors.rightMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3071,7 +3071,7 @@ Window {
             height: 38;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3081,7 +3081,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               anchors.right: parent.right;
               anchors.rightMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3124,7 +3124,7 @@ Window {
             drawFrame: false;
           }
 
-          Text {
+          Label {
             id: lblBatteryPercent;
             anchors.top: parent.top;
             anchors.topMargin: 18;
@@ -3136,7 +3136,7 @@ Window {
             selectable: false;
           }
 
-          Text {
+          Label {
             id: lblBatteryRemaining;
             anchors.top: lblBatteryPercent.bottom;
             anchors.topMargin: 4;
@@ -3172,7 +3172,7 @@ Window {
           height: 96;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 12;
             anchors.left: parent.left;
@@ -3182,7 +3182,7 @@ Window {
             selectable: false;
           }
 
-          Text {
+          Label {
             anchors.top: parent.top;
             anchors.topMargin: 30;
             anchors.left: parent.left;
@@ -3231,7 +3231,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3273,7 +3273,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3315,7 +3315,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3324,7 +3324,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblMaxCapacity;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3369,7 +3369,7 @@ Window {
             height: 56;
           }
 
-          Text {
+          Label {
             id: lblAboutOsTitle;
             anchors.left: imgAboutLogo.right;
             anchors.leftMargin: 20;
@@ -3380,7 +3380,7 @@ Window {
             selectable: false;
           }
 
-          Text {
+          Label {
             id: lblAboutOsSubtitle;
             anchors.left: lblAboutOsTitle.left;
             anchors.top: lblAboutOsTitle.bottom;
@@ -3393,7 +3393,7 @@ Window {
         }
 
         // Hardware Information Section
-        Text {
+        Label {
           id: lblAboutHwSection;
           anchors.top: cardAboutHero.bottom;
           anchors.topMargin: 14;
@@ -3426,7 +3426,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3435,7 +3435,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutDeviceName;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3471,7 +3471,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3480,7 +3480,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutHardware;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3516,7 +3516,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3525,7 +3525,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutCpu;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3561,7 +3561,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3570,7 +3570,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutMem;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3606,7 +3606,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3615,7 +3615,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutDisk;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3631,7 +3631,7 @@ Window {
         }
 
         // Software Details Section
-        Text {
+        Label {
           id: lblAboutSwSection;
           anchors.top: cardAboutHardware.bottom;
           anchors.topMargin: 14;
@@ -3664,7 +3664,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3673,7 +3673,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutOs;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3709,7 +3709,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3718,7 +3718,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutWindowing;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3754,7 +3754,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3763,7 +3763,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutDesktopSuite;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3799,7 +3799,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3808,7 +3808,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblAboutKernel;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3855,7 +3855,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3897,7 +3897,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -3906,7 +3906,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblVolumePercent;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -3973,7 +3973,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -4015,7 +4015,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -4059,7 +4059,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -4101,7 +4101,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -4110,7 +4110,7 @@ Window {
               selectable: false;
             }
 
-            Text {
+            Label {
               id: lblInputVolumePercent;
               anchors.right: parent.right;
               anchors.rightMargin: 18;
@@ -4157,7 +4157,7 @@ Window {
             padding: 0;
             drawFrame: false;
 
-            Text {
+            Label {
               anchors.left: parent.left;
               anchors.leftMargin: 18;
               anchors.verticalCenter: parent.verticalCenter;
@@ -4191,7 +4191,7 @@ Window {
           height: 52;
           drawFrame: false;
 
-          Text {
+          Label {
             anchors.left: parent.left;
             anchors.leftMargin: 18;
             anchors.verticalCenter: parent.verticalCenter;
