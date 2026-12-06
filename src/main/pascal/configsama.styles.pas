@@ -62,13 +62,13 @@ const
     '    border: 1px solid rgba(255, 255, 255, 0.08);' + LineEnding +
     '    box-shadow: none;' + LineEnding +
     '}' + LineEnding +
-    'entry#searchEntry, #searchEntry {' + LineEnding +
+    'textinput#searchEntry, #searchEntry {' + LineEnding +
     '    background-color: #ffffff;' + LineEnding +
     '    color: #1e293b;' + LineEnding +
     '    border-radius: 6px;' + LineEnding +
     '    border: 1px solid rgba(0, 0, 0, 0.1);' + LineEnding +
     '}' + LineEnding +
-    'entry#searchEntry.dark, #searchEntry.dark {' + LineEnding +
+    'textinput#searchEntry.dark, #searchEntry.dark {' + LineEnding +
     '    background-color: #27272a;' + LineEnding +
     '    color: #f1f5f9;' + LineEnding +
     '    border-radius: 6px;' + LineEnding +

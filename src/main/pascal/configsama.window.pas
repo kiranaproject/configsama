@@ -31,7 +31,7 @@ type
     FSectionTitle: TFtLabel;
 
     // Sidebar controls
-    FSearchEntry: TFtEntry;
+    FSearchEntry: TFtTextInput;
     FCategoryTree: TFtTreeView;
 
     // Content Pages
@@ -86,7 +86,7 @@ type
 
     // Password Prompt Dialog controls
     FPwdDialog: TFtWindow;
-    FPwdEntry: TFtEntry;
+    FPwdEntry: TFtTextInput;
     FPwdSubmitted: Boolean;
 
     // Wired page controls
@@ -151,7 +151,7 @@ type
     FSwDarkMode: TFtSwitch;
     FCmbAccent: TFtComboBox;
     FCmbWallpaperMode: TFtComboBox;
-    FTxtWallpaperPath: TFtEntry;
+    FTxtWallpaperPath: TFtTextInput;
     FBtnChooseWallpaper: TFtButton;
     FImgWallpaperThumb: TFtImage;
     FLblWallpaperName: TFtLabel;
@@ -212,7 +212,7 @@ type
     FCmbScreenBlank: TFtComboBox;
     FSwAutoSuspend: TFtSwitch;
     FLblMaxCapacity: TFtLabel;
-    FTxtPowerStatus: TFtEntry;
+    FTxtPowerStatus: TFtTextInput;
 
     // Mouse page controls
     FCmbPrimaryBtn: TFtComboBox;
@@ -233,13 +233,13 @@ type
     FCmbEditor: TFtComboBox;
 
     // About page controls
-    FTxtAboutOs: TFtEntry;
-    FTxtAboutShell: TFtEntry;
-    FTxtAboutWm: TFtEntry;
-    FTxtAboutToolkit: TFtEntry;
-    FTxtAboutKernel: TFtEntry;
-    FTxtAboutCpu: TFtEntry;
-    FTxtAboutMem: TFtEntry;
+    FTxtAboutOs: TFtTextInput;
+    FTxtAboutShell: TFtTextInput;
+    FTxtAboutWm: TFtTextInput;
+    FTxtAboutToolkit: TFtTextInput;
+    FTxtAboutKernel: TFtTextInput;
+    FTxtAboutCpu: TFtTextInput;
+    FTxtAboutMem: TFtTextInput;
     FImgAboutLogo: TFtImage;
     FLblAboutOsTitle: TFtLabel;
     FLblAboutOsSubtitle: TFtLabel;
@@ -372,10 +372,10 @@ type
     property AppTitle: TFtLabel read FAppTitle;
     property SectionTitle: TFtLabel read FSectionTitle;
     property CategoryTree: TFtTreeView read FCategoryTree;
-    property SearchEntry: TFtEntry read FSearchEntry;
+    property SearchEntry: TFtTextInput read FSearchEntry;
     property SwDarkMode: TFtSwitch read FSwDarkMode;
     property CmbAccent: TFtComboBox read FCmbAccent;
-    property TxtWallpaperPath: TFtEntry read FTxtWallpaperPath;
+    property TxtWallpaperPath: TFtTextInput read FTxtWallpaperPath;
     property ImgWallpaperThumb: TFtImage read FImgWallpaperThumb;
     property LblWallpaperName: TFtLabel read FLblWallpaperName;
     property CardWallpaperPresets: TFtContainer read FCardWallpaperPresets;
@@ -545,9 +545,9 @@ begin
 
   // Sidebar
   w := FindWidget('searchEntry');
-  if w is TFtEntry then
+  if w is TFtTextInput then
   begin
-    FSearchEntry := TFtEntry(w);
+    FSearchEntry := TFtTextInput(w);
     FSearchEntry.OnChange := @HandleSearchChange;
   end;
 
@@ -900,7 +900,7 @@ begin
   end;
 
   w := FindWidget('txtWallpaperPath');
-  if w is TFtEntry then FTxtWallpaperPath := TFtEntry(w);
+  if w is TFtTextInput then FTxtWallpaperPath := TFtTextInput(w);
 
   w := FindWidget('btnChooseWallpaper');
   if w is TFtButton then
@@ -1213,7 +1213,7 @@ begin
   if w is TFtLabel then FLblMaxCapacity := TFtLabel(w);
 
   w := FindWidget('txtPowerStatus');
-  if w is TFtEntry then FTxtPowerStatus := TFtEntry(w);
+  if w is TFtTextInput then FTxtPowerStatus := TFtTextInput(w);
 
   // Mouse controls
   w := FindWidget('cmbPrimaryBtn');
@@ -3547,7 +3547,7 @@ begin
     lblInstr := TFtLabel.Create(FPwdDialog, 20, 42, 340, 22, 'Enter the password for "' + ASsid + '"');
     lblInstr.Selectable := False;
 
-    FPwdEntry := TFtEntry.Create(FPwdDialog, 20, 74, 340, 32);
+    FPwdEntry := TFtTextInput.Create(FPwdDialog, 20, 74, 340, 32);
     FPwdEntry.Placeholder := 'Password';
 
     btnCancel := TFtButton.Create(FPwdDialog, 180, 130, 80, 32, 'Cancel');

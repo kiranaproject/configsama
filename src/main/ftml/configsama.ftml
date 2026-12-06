@@ -41,7 +41,7 @@ Window {
       padding: 0;
       drawFrame: false;
 
-      Entry {
+      TextInput {
         id: searchEntry;
         anchors.left: parent.left;
         anchors.right: parent.right;
@@ -2138,7 +2138,7 @@ Window {
             selectable: false;
           }
 
-          Entry {
+          TextInput {
             id: txtWallpaperPath;
             anchors.top: lblWallpaperName.bottom;
             anchors.topMargin: 8;
@@ -2706,7 +2706,7 @@ Window {
               selectable: false;
             }
 
-            Entry {
+            TextInput {
               id: txtUserAccount;
               visible: false;
               text: "afumi (Administrator)";
@@ -3336,7 +3336,7 @@ Window {
           }
         }
 
-        Entry { id: txtPowerStatus; visible: false; text: "100%"; }
+        TextInput { id: txtPowerStatus; visible: false; text: "100%"; }
       }
 
       // ── 10. About Page ──
